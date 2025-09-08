@@ -1,7 +1,6 @@
 # PDF to Audiobook Converter
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20|%20macOS%20|%20Linux-lightgrey.svg)]()
 
 A professional desktop application that converts PDF documents into high-quality audio files using advanced text-to-speech technology. Perfect for accessibility, learning, and multitasking scenarios.
